@@ -3,5 +3,3 @@ pandas
 requests
 gtts
 deep_translator
-google.generativeai
-json
